@@ -4,7 +4,7 @@ Welcome to the DotCrypt documentation! Transform your text into mysterious dot p
 
 ---
 
-## 📋 **Table of Contents**
+## 📋 Table of Contents
 - [What is DotCrypt?](#what-is-dotcrypt)
 - [Features](#features)
 - [Installation](#installation)
@@ -17,11 +17,11 @@ Welcome to the DotCrypt documentation! Transform your text into mysterious dot p
 
 ---
 
-## 🎯 **What is DotCrypt?**
+## 🎯 What is DotCrypt?
 
 DotCrypt is a Python-based text encryption tool that converts your messages into unique dot patterns using randomized substitution mapping. Unlike traditional encryption that outputs random characters, DotCrypt creates visually appealing dot sequences that can be easily shared and recognized.
 
-### **Key Concepts:**
+### Key Concepts:
 - **Input:** Any text (letters, numbers, emojis, special characters)
 - **Output:** Sequences of dots and spaces (`. .. ... .... .....`)
 - **Encryption:** Randomized mapping ensures different outputs each time
@@ -29,20 +29,20 @@ DotCrypt is a Python-based text encryption tool that converts your messages into
 
 ---
 
-## ✨ **Features**
+## ✨ Features
 
-### **🔐 Core Encryption**
+### 🔐 Core Encryption
 - **100+ Character Support** - Letters, numbers, punctuation, international characters, and emojis
 - **Randomized Substitution** - Each character maps to unique dot patterns
 - **Variable Output** - Same input creates different encrypted patterns each run
 - **Bidirectional** - Full encryption and decryption capabilities
 
-### **💾 Advanced Technology**
+### 💾 Advanced Technology
 - **Base62 Compression** - Compact key storage with significant size reduction
 - **Binary File Format** - Efficient `.ab` key files with UTF-8 encoding
 - **Cross-Platform** - Works on Windows, macOS, and Linux
 
-### **🖥️ User Experience**
+### 🖥️ User Experience
 - **Interactive CLI** - Menu-driven interface for easy navigation
 - **Clipboard Integration** - Automatic copying with `pyperclip`
 - **Error Handling** - Graceful handling of missing files and invalid inputs
@@ -50,31 +50,26 @@ DotCrypt is a Python-based text encryption tool that converts your messages into
 
 ---
 
-## 📦 **Installation**
+## 📦 Installation
 
-### **Requirements**
+### Requirements
 - Python 3.6 or higher
 - `pyperclip` library for clipboard functionality
 
-### **Step-by-Step Setup**
+### Step-by-Step Setup
 
 1. **Clone the Repository**
-git clone https://github.com/anugrhaswi/dotcrypt.git
-cd dotcrypt
-
-text
+`git clone https://github.com/anugrhaswi/dotcrypt.git` then
+`cd dotcrypt`
 
 2. **Install Dependencies**
-pip install pyperclip
-
-text
+`pip install pyperclip`
 
 3. **Run DotCrypt**
-python dotcrypt.py
+`python dotcrypt.py`
 
-text
 
-### **Linux Additional Setup**
+### Linux Additional Setup
 For clipboard functionality on Linux, install one of these:
 Ubuntu/Debian
 sudo apt-get install xclip
@@ -82,27 +77,26 @@ sudo apt-get install xclip
 Or alternatively
 sudo apt-get install xsel
 
-text
 
 ---
 
-## 🚀 **Quick Start**
+## 🚀 Quick Start
 
-### **Basic Encryption**
+### Basic Encryption
 1. Run `python dotcrypt.py`
 2. Choose option `1` (Encrypt)
 3. Enter your message: `Hello World! 🌍`
 4. DotCrypt generates encrypted output: `.. ... .... ..... .. ... ....`
 5. Key file `bokachokabeho.ab` is automatically created
 
-### **Basic Decryption**
+### Basic Decryption
 1. Run `python dotcrypt.py`
 2. Choose option `2` (Decrypt)
 3. Paste your encrypted dots: `.. ... .... ..... .. ... ....`
 4. Enter key filename: `bokachokabeho.ab`
 5. Original message is recovered and displayed
 
-### **Example Session**
+### Example Session
 🔮 DotCrypt - Advanced Text Encryption System 🔮
 
 Encrypt
@@ -120,26 +114,25 @@ Encrypted: .. .. ....... .... ...... .. .. .... ... ...... ..
 Key saved to: bokachokabeho.ab
 Result copied to clipboard!
 
-text
 
 ---
 
-## 🔧 **How It Works**
+## 🔧 How It Works
 
-### **Encryption Process**
+### Encryption Process
 1. **Character Analysis** - DotCrypt identifies all unique characters in your input
 2. **Random Mapping** - Each character gets mapped to a random dot pattern (1-10 dots)
 3. **Pattern Generation** - Text converts to dot sequences with spaces as separators
 4. **Key Creation** - Character mappings stored in compressed binary format
 5. **Output** - Encrypted dots displayed and copied to clipboard
 
-### **Key File Structure**
+### Key File Structure
 - **Format:** Binary `.ab` files with UTF-8 encoding
 - **Compression:** Base62 encoding for ~60% size reduction
 - **Content:** Character-to-dot-pattern mapping dictionary
 - **Security:** Each encryption creates a unique key file
 
-### **Decryption Process**
+### Decryption Process
 1. **Key Loading** - DotCrypt reads the specified `.ab` key file
 2. **Pattern Parsing** - Encrypted dots split into individual patterns
 3. **Reverse Mapping** - Each dot pattern matched to original character
@@ -147,18 +140,17 @@ text
 
 ---
 
-## 🎓 **Advanced Usage**
+## 🎓 Advanced Usage
 
-### **Custom Key Filenames**
+### Custom Key Filenames
 While DotCrypt defaults to `bokachokabeho.ab`, you can rename key files:
 After encryption, rename the key file
 mv bokachokabeho.ab my_secret_key.ab
 
 Use custom name during decryption
 When prompted, enter: my_secret_key.ab
-text
 
-### **Batch Processing**
+### Batch Processing
 For multiple messages, create separate key files:
 Message 1: Creates bokachokabeho.ab
 python dotcrypt.py
@@ -172,9 +164,7 @@ python dotcrypt.py
 Rename key for message 2
 mv bokachokabeho.ab message2_key.ab
 
-text
-
-### **Security Best Practices**
+### Security Best Practices
 - **Keep key files secure** - Without the `.ab` file, decryption is impossible
 - **Use unique keys** - Don't reuse key files for multiple messages
 - **Backup important keys** - Store copies of critical key files safely
@@ -182,25 +172,23 @@ text
 
 ---
 
-## 🛠️ **Technical Details**
+## 🛠️ Technical Details
 
-### **Algorithm Overview**
+### Algorithm Overview
 - **Type:** Substitution cipher with randomized mapping
 - **Character Set:** Unicode support for international characters and emojis
 - **Pattern Length:** 1-10 dots per character (randomized)
 - **Separator:** Single space between character patterns
 - **Compression:** Base62 encoding (0-9, A-Z, a-z)
 
-### **File Specifications**
+### File Specifications
 Key File Format (.ab):
 ├── Binary encoding with UTF-8 support
 ├── Base62 compressed character mappings
 ├── Dictionary structure: {character: dot_pattern}
 └── Average size: 40-60% smaller than uncompressed
 
-text
-
-### **Performance Characteristics**
+### Performance Characteristics
 - **Speed:** Near-instantaneous for typical message lengths
 - **Memory:** Minimal RAM usage, processes character-by-character
 - **Storage:** Compressed key files typically under 1KB for most messages
@@ -208,14 +196,12 @@ text
 
 ---
 
-## ❓ **Troubleshooting**
+## ❓ Troubleshooting
 
-### **Common Issues**
+### Common Issues
 
 **"No module named 'pyperclip'"**
 pip install pyperclip
-
-text
 
 **"Key file not found"**
 - Ensure the `.ab` file exists in the DotCrypt directory
@@ -232,7 +218,7 @@ text
 - Verify no characters were lost during copy/paste
 - Check that correct key file is being used
 
-### **Linux Clipboard Setup**
+### Linux Clipboard Setup
 Test clipboard functionality
 echo "test" | xclip -selection clipboard
 
@@ -242,27 +228,25 @@ sudo apt-get install xclip
 OR
 sudo apt-get install xsel
 
-text
-
 ---
 
-## 🤝 **Contributing**
+## 🤝 Contributing
 
 We welcome contributions to make DotCrypt even better!
 
-### **Ways to Contribute**
+### Ways to Contribute
 - 🐛 **Report bugs** - Use GitHub Issues
 - 💡 **Suggest features** - Share creative ideas
 - 📝 **Improve documentation** - Help make instructions clearer
 - 🔧 **Submit code** - Create pull requests with improvements
 
-### **Development Setup**
+### Development Setup
 1. Fork the repository
 2. Create a feature branch: `git checkout -b feature-name`
 3. Make your changes and test thoroughly
 4. Submit a pull request with description of changes
 
-### **Code Style Guidelines**
+### Code Style Guidelines
 - Follow PEP 8 Python style guidelines
 - Add comments for complex logic
 - Include docstrings for new functions
@@ -270,16 +254,16 @@ We welcome contributions to make DotCrypt even better!
 
 ---
 
-## 📚 **Additional Resources**
+## 📚 Additional Resources
 
-- **[GitHub Repository](https://github.com/AnugrahaBhujel/dotcrypt)** - Latest code and releases
-- **[Issues](https://github.com/AnugrahaBhujel/dotcrypt/issues)** - Bug reports and feature requests
-- **[Discussions](https://github.com/AnugrahaBhujel/dotcrypt/discussions)** - Community conversations
-- **[Creative Ideas](Creative-Ideas-&-Use-Cases)** - Explore unique applications
+- GitHub Repository — Latest code and releases
+- Issues — Bug reports and feature requests
+- Discussions — Community conversations
+- Creative Ideas — Explore unique applications
 
 ---
 
-## 📞 **Support**
+## 📞 Support
 
 Need help? Here's how to get support:
 
@@ -290,6 +274,7 @@ Need help? Here's how to get support:
 
 ---
 
-*Created with ❤️ by Anugraha Bhujel as a Python learning project exploring encryption concepts, file I/O, and data compression techniques.*
+*Created with ❤️ by Anugrha Bhujel as a Python learning project exploring encryption concepts, file I/O, and data compression techniques.*
 
-**Ready to transform your messages into mysterious dot patterns? Let's encrypt!
+**Ready to transform your messages into mysterious dot patterns? Let's encrypt!**
+
