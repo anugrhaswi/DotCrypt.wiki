@@ -59,7 +59,7 @@ DotCrypt is a Python-based text encryption tool that converts your messages into
 ### **Step-by-Step Setup**
 
 1. **Clone the Repository**
-git clone https://github.com/AnugrahaBhujel/dotcrypt.git
+git clone https://github.com/anugrhaswi/dotcrypt.git
 cd dotcrypt
 
 text
